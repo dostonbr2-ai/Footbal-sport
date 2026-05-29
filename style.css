@@ -1,0 +1,195 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body{
+    background-color: #1D125D;
+    font-family: poppins;
+}
+
+.container{
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+
+}
+
+.Logo{
+    margin-top: 19px;
+}
+
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    padding-top: 20px;
+}
+
+
+.links{
+    display: flex;
+    gap: 20px;
+}
+
+.links a{
+    text-decoration: none;
+    color: #FFFFFF;
+}
+
+.button{
+    background-color: #2CE8DA;
+    border: solid 1px #2CE8DA;
+    color: #025BFF;
+    padding: 12px;
+    border-radius: 16px;
+}
+
+.hero {
+    width: 100%;
+    margin-top: 30px; 
+}
+
+.hero img {
+    width: 100%;        
+    display: block;     
+    object-fit: cover;  
+    border-radius: 20px; 
+}
+
+.features{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 40px;
+}
+
+.feature-item{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.feature-item img{
+    width: 70px;
+    height: auto;
+}
+
+.feature-text h3{
+    color: #2CE8DA;
+}
+
+.feature-text p{
+    color: #FFFFFF;
+}
+
+.section-title{
+    text-align: center;
+    padding-top: 66px;
+    color: #FFFFFF;
+}
+
+.teams-list{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 40px;
+    gap: 15px;
+}
+
+.circle{
+    width: 150px;
+    height: 150px;
+    border: 2px solid #2CE8DA;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #171D8D;
+}
+
+.circle img{
+    max-width: 80%;
+    max-height: 80%;
+    object-fit: contain;
+}
+
+.store-center {
+    display: flex;
+    justify-content: center;
+    margin: 50px 0;
+}
+
+.visit-btn {
+    background: white;
+    color: #025BFF;
+    padding: 12px 40px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.newsletter {
+    margin-top: 100px; 
+}
+
+.newsletter-box {
+    position: relative;
+    background-color: #121182;
+    border: 2px solid #2CE8DA;
+    border-radius: 20px;
+    height: 300px;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    padding-right: 80px;
+}
+
+.jerseys-overlap {
+    position: absolute;
+    left: 40px;
+    bottom: 2px;
+    height: 125%;
+    
+}
+
+.newsletter-content h2 {
+    color: white;
+    font-size: 32px;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+.input-row {
+    display: flex;
+    gap: 15px;
+}
+
+.input-row input {
+    background: transparent;
+    border: 1px solid white;
+    border-radius: 30px;
+    padding: 12px 25px;
+    color: white;
+    width: 300px;
+}
+
+.send-btn {
+    background: transparent;
+    border: 1px solid white;
+    border-radius: 30px;
+    padding: 12px 35px;
+    color: white;
+    cursor: pointer;
+}
+
+.footer {
+    text-align: center;
+    color: #2CE8DA; 
+    background-color: #171D8D;
+    padding: 40px 0;
+    margin-top: 45px;
+    font-size: 14px;
+}
